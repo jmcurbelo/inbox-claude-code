@@ -25,7 +25,7 @@ Organizadas por grupo muscular; una imagen sirve para todas las rutinas en las q
 | triceps | Extensión unilateral de tríceps en polea | `triceps/extension-triceps-unilateral-polea.jpg` | ✅ |
 | triceps | Extensión cruzada de tríceps en polea | `triceps/extension-triceps-cruzada-polea.jpg` | ✅ |
 | espalda | Jalón al pecho con agarre neutro | `espalda/jalon-pecho-agarre-neutro.jpg` | ✅ |
-| espalda | Jalón al pecho con agarre pronado medio | `espalda/jalon-pecho-pronado.jpg` | ⏳ |
+| espalda | Jalón al pecho con agarre pronado medio | `espalda/jalon-pecho-pronado.jpg` | ✅ |
 | espalda | Jalón unilateral en polea | `espalda/jalon-unilateral-polea.jpg` | ⏳ |
 | espalda | Jalón de brazos rectos | `espalda/jalon-brazos-rectos.jpg` | ⏳ |
 | espalda | Dominada asistida con agarre neutro | `espalda/dominada-asistida-neutro.jpg` | ⏳ |
