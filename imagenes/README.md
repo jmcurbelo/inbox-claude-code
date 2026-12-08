@@ -18,7 +18,7 @@ Organizadas por grupo muscular; una imagen sirve para todas las rutinas en las q
 | hombros | Rotación externa de hombro | `hombros/rotacion-externa-hombro.jpg` | ✅ |
 | hombros | Face pull con cuerda | `hombros/face-pull-cuerda.jpg` | ⏳ |
 | hombros | Apertura inversa con pecho apoyado | `hombros/apertura-inversa-pecho-apoyado.jpg` | ✅ |
-| hombros | Apertura inversa unilateral en polea | `hombros/apertura-inversa-unilateral-polea.jpg` | ⏳ |
+| hombros | Apertura inversa unilateral en polea | `hombros/apertura-inversa-unilateral-polea.jpg` | ✅ |
 | hombros | Apertura inversa en polea | `hombros/apertura-inversa-polea.jpg` | ⏳ |
 | hombros | Encogimientos con mancuernas | `hombros/encogimientos-mancuernas.jpg` | ⏳ |
 | triceps | Extensión de tríceps con cuerda | `triceps/extension-triceps-cuerda.jpg` | ✅ |
