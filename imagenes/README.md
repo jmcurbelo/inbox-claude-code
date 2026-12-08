@@ -29,7 +29,7 @@ Organizadas por grupo muscular; una imagen sirve para todas las rutinas en las q
 | espalda | Jalón unilateral en polea | `espalda/jalon-unilateral-polea.jpg` | ⏳ |
 | espalda | Jalón de brazos rectos | `espalda/jalon-brazos-rectos.jpg` | ⏳ |
 | espalda | Dominada asistida con agarre neutro | `espalda/dominada-asistida-neutro.jpg` | ⏳ |
-| espalda | Remo con mancuernas y pecho apoyado | `espalda/remo-mancuernas-pecho-apoyado.jpg` | ⏳ |
+| espalda | Remo con mancuernas y pecho apoyado | `espalda/remo-mancuernas-pecho-apoyado.jpg` | ✅ |
 | espalda | Remo con pecho apoyado en máquina | `espalda/remo-pecho-apoyado-maquina.jpg` | ⏳ |
 | espalda | Remo sentado en polea con agarre neutro | `espalda/remo-sentado-polea-neutro.jpg` | ⏳ |
 | biceps | Curl sentado con mancuernas | `biceps/curl-sentado-mancuernas.jpg` | ⏳ |
