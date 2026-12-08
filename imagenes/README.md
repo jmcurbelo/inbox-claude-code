@@ -41,7 +41,7 @@ Organizadas por grupo muscular; una imagen sirve para todas las rutinas en las q
 | pierna | Peso muerto rumano con mancuernas | `pierna/peso-muerto-rumano-mancuernas.jpg` | ✅ |
 | pierna | Hip thrust con barra o mancuerna | `pierna/hip-thrust.jpg` | ⏳ |
 | pierna | Extensión de piernas | `pierna/extension-piernas.jpg` | ✅ |
-| pierna | Curl femoral sentado | `pierna/curl-femoral-sentado.jpg` | ⏳ |
+| pierna | Curl femoral sentado | `pierna/curl-femoral-sentado.jpg` | ✅ |
 | pierna | Elevación de talones de pie | `pierna/elevacion-talones-pie.jpg` | ⏳ |
 | pierna | Máquina de abductores de cadera | `pierna/abductores-maquina.jpg` | ⏳ |
 | pierna | Máquina de aductores de cadera | `pierna/aductores-maquina.jpg` | ⏳ |
