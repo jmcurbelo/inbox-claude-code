@@ -38,7 +38,7 @@ Organizadas por grupo muscular; una imagen sirve para todas las rutinas en las q
 | biceps | Curl predicador en máquina | `biceps/curl-predicador-maquina.jpg` | ⏳ |
 | pierna | Hack squat | `pierna/hack-squat.jpg` | ✅ |
 | pierna | Sentadilla goblet a banco | `pierna/sentadilla-goblet-banco.jpg` | ⏳ |
-| pierna | Peso muerto rumano con mancuernas | `pierna/peso-muerto-rumano-mancuernas.jpg` | ⏳ |
+| pierna | Peso muerto rumano con mancuernas | `pierna/peso-muerto-rumano-mancuernas.jpg` | ✅ |
 | pierna | Hip thrust con barra o mancuerna | `pierna/hip-thrust.jpg` | ⏳ |
 | pierna | Extensión de piernas | `pierna/extension-piernas.jpg` | ⏳ |
 | pierna | Curl femoral sentado | `pierna/curl-femoral-sentado.jpg` | ⏳ |
